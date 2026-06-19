@@ -7,7 +7,7 @@ export const { getClient, query, PreloadQuery } = registerApolloClient(() => {
     link: new HttpLink({
       uri: process.env.ERXES_API_URL || "https://dekenex.next.erxes.io/gateway/graphql",
       headers: {
-        "x-app-token": process.env.ERXES_APP_TOKEN || "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRQb3J0YWxJZCI6IlMxR2tiZV9YS1M3QXF3ZUxRMzJsdCIsImlhdCI6MTc4MTYwNTk4MX0.o3C737w6OL0JLZAfz-mJd8bi9xG_jzgeQ8GNUW6S-PQ",
+        "x-app-token": process.env.ERXES_APP_TOKEN || "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRQb3J0YWxJZCI6IjFmN1pid1gtWVA5Zmc1MmpRLTlfSyIsImlhdCI6MTc4MTc3ODkwMn0.SNGl8ElY7biFhrt6ZZU_2EGSC2eLtdgnWtifxADIgLQ",
       },
     }),
   });
