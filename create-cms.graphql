@@ -1,0 +1,11 @@
+mutation CpContentCreateCMS($input: ContentCMSInput) {
+  cpContentCreateCMS(input: $input) {
+    _id
+    clientPortalId
+    name
+    description
+    language
+    languages
+    postUrlField
+  }
+}

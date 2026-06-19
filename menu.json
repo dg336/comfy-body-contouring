@@ -1,0 +1,20 @@
+[
+  { "label": "Нүүр", "url": "/", "order": 1, "kind": "header",
+    "translations": [{ "language": "en", "title": "Home" }, { "language": "ko", "title": "홈" }] },
+  { "label": "Бидний тухай", "url": "/about", "order": 2, "kind": "header",
+    "translations": [{ "language": "en", "title": "About" }, { "language": "ko", "title": "소개" }] },
+  { "label": "Үйлчилгээ", "url": "/services", "order": 3, "kind": "header",
+    "translations": [{ "language": "en", "title": "Services" }, { "language": "ko", "title": "서비스" }] },
+  { "label": "Сошиал", "url": "/#social", "order": 4, "kind": "header",
+    "translations": [{ "language": "en", "title": "Social" }, { "language": "ko", "title": "소셜" }] },
+  { "label": "Холбоо барих", "url": "/contact", "order": 5, "kind": "header",
+    "translations": [{ "language": "en", "title": "Contact" }, { "language": "ko", "title": "연락처" }] },
+  { "label": "Нүүр", "url": "/", "order": 1, "kind": "footer",
+    "translations": [{ "language": "en", "title": "Home" }, { "language": "ko", "title": "홈" }] },
+  { "label": "Бидний тухай", "url": "/about", "order": 2, "kind": "footer",
+    "translations": [{ "language": "en", "title": "About" }, { "language": "ko", "title": "소개" }] },
+  { "label": "Үйлчилгээ", "url": "/services", "order": 3, "kind": "footer",
+    "translations": [{ "language": "en", "title": "Services" }, { "language": "ko", "title": "서비스" }] },
+  { "label": "Холбоо барих", "url": "/contact", "order": 4, "kind": "footer",
+    "translations": [{ "language": "en", "title": "Contact" }, { "language": "ko", "title": "연락처" }] }
+]

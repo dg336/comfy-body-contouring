@@ -1,0 +1,35 @@
+[
+  {
+    "section": "about",
+    "name": "Бидний тухай",
+    "slug": "about",
+    "description": "Comfy - LPG биеийн хэлбэржүүлэх төв",
+    "content": "Comfy нь Францын LPG Group-ийн албан ёсны баталгаатай эмчилгээний төв юм. Бид эмэгтэйчүүдийн биеийн хэлбэржүүлэх, өөх багасгах, целлюлит арилгах, арьс чангалах үйлчилгээг үзүүлдэг.\n\nБидний ашигладаг технологи:\n- Cellu M6 Infinity® - 7 патенттай хамгийн сүүлийн үеийн төхөөрөмж\n- Mobilift M6 Connect® - Нүүрний хэлбэржүүлэлт\n\nБидний хаяг: Хан-Уул дүүрэг, Кинг тауэр 135, NPOINT төв\nУтас: 91916681, 98111998",
+    "translations": [
+      { "language": "en", "title": "About Us", "content": "Comfy is an official LPG body contouring center. We provide services for women including body shaping, fat reduction, cellulite removal, and skin firming.\n\nOur technologies:\n- Cellu M6 Infinity® - Latest device with 7 patents\n- Mobilift M6 Connect® - Face contouring\n\nAddress: Khan-Uul district, King Tower 135, NPOINT center\nPhone: 91916681, 98111998" },
+      { "language": "ko", "title": "회사 소개", "content": "Comfy는 프랑스 LPG Group의 공식 바디 컨투어링 센터입니다. 여성을 위한 바디 쉐이핑, 지방 감소, 셀룰라이트 제거, 피부 탄력 서비스를 제공합니다.\n\n기술:\n- Cellu M6 Infinity® - 7개 특허 최신 장비\n- Mobilift M6 Connect® - 얼굴 컨투어링\n\n주소: Khan-Uul district, King Tower 135, NPOINT center\n전화: 91916681, 98111998" }
+    ]
+  },
+  {
+    "section": "services",
+    "name": "Үйлчилгээ",
+    "slug": "services",
+    "description": "Бидний үзүүлдэг бүх үйлчилгээ",
+    "content": "Бидний үйлчилгээ:\n\n1. LPG Биеийн хэлбэржүүлэлт\n- Гар, мөр, умс\n- Хэвлий, бэлхүүс\n- Гуя, шилбэ\n- Бүтэн бие\n\n2. Нүүрний эмчилгээ\n- Үрчлээ бүдгэрүүлэлт\n- Арьс чангалах\n- Хөхөө өргөх\n\n3. Endermologie® технологи\n- 93% целлюлит бүдгэрүүлэлт\n- -5.8см бэлхүүс багасгалт\n- +71% арьс чангалалт\n\nҮнийн мэдээлэл:\n- Ганц хэсэг: 50,000₮\n- Хоёр хэсэг: 80,000₮\n- Бүтэн бие: 120,000₮\n- Нүүр: 60,000₮",
+    "translations": [
+      { "language": "en", "title": "Services", "content": "Our Services:\n\n1. LPG Body Contouring\n- Arms, shoulders, back\n- Abdomen, waist\n- Thighs, shins\n- Full body\n\n2. Face Treatment\n- Wrinkle reduction\n- Skin firming\n- Face lift\n\n3. Endermologie® Technology\n- 93% cellulite reduction\n- -5.8cm waist reduction\n- +71% skin firmness\n\nPricing:\n- Single area: 50,000₮\n- Double area: 80,000₮\n- Full body: 120,000₮\n- Face: 60,000₮" },
+      { "language": "ko", "title": "서비스", "content": "서비스:\n\n1. LPG 바디 컨투어링\n- 팔, 어깨, 등\n- 복부, 허리\n- 허벅지, 정강이\n- 전신\n\n2. 페이스 트리트먼트\n- 주름 감소\n- 피부 탄력\n- 페이스 리프트\n\n3. Endermologie® 기술\n- 93% 셀룰라이트 감소\n- -5.8cm 허리 감소\n- +71% 피부 탄력\n\n가격:\n- 단일 부위: 50,000₮\n- 이중 부위: 80,000₮\n- 전신: 120,000₮\n- 얼굴: 60,000₮" }
+    ]
+  },
+  {
+    "section": "contact",
+    "name": "Холбоо барих",
+    "slug": "contact",
+    "description": "Бидэнтэй холбоо барих",
+    "content": "Хаяг: Хан-Уул дүүрэг, Кинг тауэр 135, NPOINT төв\n\nУтас: 91916681, 98111998\n\nИмэйл: hello@comfy.mn\n\nЦагийн хуваарь: Да-Ба: 9:00 - 20:00\n\nInstagram: @comfy_body_contouring\n\nFacebook: Comfy Body Contouring",
+    "translations": [
+      { "language": "en", "title": "Contact Us", "content": "Address: Khan-Uul district, King Tower 135, NPOINT center\n\nPhone: 91916681, 98111998\n\nEmail: hello@comfy.mn\n\nHours: Mon-Sat: 9:00 - 20:00\n\nInstagram: @comfy_body_contouring\n\nFacebook: Comfy Body Contouring" },
+      { "language": "ko", "title": "연락처", "content": "주소: Khan-Uul district, King Tower 135, NPOINT center\n\n전화: 91916681, 98111998\n\n이메일: hello@comfy.mn\n\n영업시간: 월-토: 9:00 - 20:00\n\n인스타그램: @comfy_body_contouring\n\n페이스북: Comfy Body Contouring" }
+    ]
+  }
+]

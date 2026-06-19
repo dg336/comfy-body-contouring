@@ -1,0 +1,10 @@
+{
+  "input": {
+    "name": "Comfy CMS",
+    "description": "Headless CMS for Comfy Body Contouring website.",
+    "content": "Pages, posts, navigation, categories, tags, and services for LPG body contouring.",
+    "language": "mn",
+    "languages": ["mn", "en", "ko"],
+    "postUrlField": "slug"
+  }
+}
